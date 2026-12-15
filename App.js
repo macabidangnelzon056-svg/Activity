@@ -143,7 +143,7 @@ export default function App() {
   );
 }
 
-// 7. Styles
+// 7. Styles Sheet
 const styles = StyleSheet.create({
   container: {
     flex: 1,
