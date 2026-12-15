@@ -19,6 +19,7 @@ const CartProvider = ({ children }) => {
   const [cart, setCart] = useState([]);
   const [saving, setSaving] = useState(false);
 
+  //adds a new product without removing existing ones. 
   const addToCart = (product) => {
     setCart((previousCart) => [...previousCart, product]);
 
