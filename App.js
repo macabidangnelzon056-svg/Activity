@@ -134,7 +134,7 @@ const AppNavigation = () => {
   );
 };
 
-// 6. Main App
+// 6. Main App Function
 export default function App() {
   return (
     <CartProvider>
