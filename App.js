@@ -14,6 +14,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 const CartContext = createContext();
 
 // 2. Create Provider
+// Stores all products in the shopping cart.
 const CartProvider = ({ children }) => {
   const [cart, setCart] = useState([]);
   const [saving, setSaving] = useState(false);
