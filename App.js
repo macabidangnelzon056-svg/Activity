@@ -36,7 +36,7 @@ const CartProvider = ({ children }) => {
   );
 };
 
-// 3. Shop Screen
+// 3. Shop Screen View
 const ShopScreen = () => {
   const { addToCart, cart, saving } = useContext(CartContext);
 
