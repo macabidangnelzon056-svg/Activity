@@ -74,7 +74,7 @@ const ShopScreen = () => {
   );
 };
 
-// 4. Saving cart Screen
+// 4. Saving const Screen
 const CartScreen = () => {
   const { cart, saving } = useContext(CartContext);
 
