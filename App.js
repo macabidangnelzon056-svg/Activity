@@ -113,7 +113,7 @@ const CartScreen = () => {
   );
 };
 
-// 5. Create Tab Navigator
+// ngadi an sa create tab navigation
 const Tab = createBottomTabNavigator();
 
 const AppNavigation = () => {
