@@ -10,7 +10,7 @@ import {
 import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
-// Remove new item
+// Cart CreatContext
 const CartContext = createContext();
 
 // 2. Create Products
